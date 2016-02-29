@@ -1,4 +1,4 @@
-#### Snippets
+#### Wiki
 * [Features](https://github.com/coomar2841/android-multipicker-library/wiki/1.-Features)
 * [Picking Images](https://github.com/coomar2841/android-multipicker-library/wiki/2.-Picking-Images)
 * [Picking Videos](https://github.com/coomar2841/android-multipicker-library/wiki/3.-Picking-Videos)
