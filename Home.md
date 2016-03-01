@@ -4,6 +4,7 @@
 * [Picking Videos](https://github.com/coomar2841/android-multipicker-library/wiki/3.-Picking-Videos)
 * [Picking Files](https://github.com/coomar2841/android-multipicker-library/wiki/4.-Picking-Files)
 * [Picking Audios](https://github.com/coomar2841/android-multipicker-library/wiki/5.-Picking-Audio)
+* [Handling incoming shares](https://github.com/coomar2841/android-multipicker-library/wiki/6.-Handling-incoming-shares)
 
 #### Runtime Permissions
 
