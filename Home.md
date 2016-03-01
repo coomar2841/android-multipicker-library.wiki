@@ -5,6 +5,10 @@
 * [Picking Files](https://github.com/coomar2841/android-multipicker-library/wiki/4.-Picking-Files)
 * [Picking Audios](https://github.com/coomar2841/android-multipicker-library/wiki/5.-Picking-Audio)
 
+#### Runtime Permissions
+
+The library uses two permissions which should be granted at runtime for devices running Android 6.0 and above. These permissions are: `WRITE_EXTERNAL_STORAGE` and `READ_CONTACTS`. Your app should handle the job of granting these permissions.
+
 #### Common methods
 
 ###### Setting extras
